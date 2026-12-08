@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="128" viewBox="0 0 520 128" role="img" aria-labelledby="title">
+  <title id="title">Savanna Brew Café</title>
+  <rect x="4" y="4" width="120" height="120" rx="60" fill="#6F4E37"/>
+  <path d="M37 48h52v35a19 19 0 0 1-19 19H56a19 19 0 0 1-19-19z" fill="#F5E9DA"/>
+  <path d="M89 57h9a13 13 0 0 1 0 26h-9" fill="none" stroke="#F5E9DA" stroke-width="8"/>
+  <path d="M49 38c-6-8 7-10 2-19M66 38c-6-8 7-10 2-19M82 38c-6-8 7-10 2-19" fill="none" stroke="#D9822B" stroke-linecap="round" stroke-width="5"/>
+  <path d="M34 91h57" stroke="#D9822B" stroke-linecap="round" stroke-width="6"/>
+  <text x="146" y="67" fill="#2B1B12" font-family="Georgia,serif" font-size="42" font-weight="700">Savanna Brew</text>
+  <text x="148" y="100" fill="#6F4E37" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="5">CAFÉ · NAIROBI</text>
+</svg>
